@@ -1,4 +1,3 @@
-# Sezione introduttiva
 ## Team members:
 * Alice Fasoli, alice.fasoli@studenti.unitn.it, @alicefasoli
 * Federico Montagna, federico.montagna@studenti.unitn.it, @FedeMont
